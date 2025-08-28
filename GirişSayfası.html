@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MCfoto Ya Hoş Geldiniz!" />
+    <title>Giriş Sayfası</title>
+</head>
+<body>
+    <h1>Siteye Girmek İçin Şifre Ve Kullanıcı Adı Belirtmeniz Gerek!</h1>
+    <form action="http://127.0.0.1:5500/MCFoto.html" target="_blank">
+        <label for="kullaniciadi">
+           Kullanıcı Adı: <input type="text" required maxlength="16" placeholder="Kullanıcı Adınızı Yazın." id="kullaniciadi"><br><br>
+        </label>
+        <label for="sifre">
+           Şifre: <input type="password" required maxlength="15" placeholder="Şifrenizi Yazın." id="sifre"><br><br>
+        </label>
+        <label for="eposta">
+           E-Posta: <input type="email" required placeholder="Eposta Girin." id="eposta"><br>
+        </label>
+        <label for="kabul">
+           Gizlilik Anlaşmasını Kabul Ediyorum. <input type="checkbox" required id="kabul"><br><br>
+        </label>
+        Cinsiyet:<br>
+        <label for="erkek">
+            <input type="radio" name="Cinsiyet" value="Erkek" required id="erkek"> Erkek
+        </label>
+        <label for="kiz">
+            <input type="radio" name="Cinsiyet" value="Kadın" required id="kiz"> Kadın <br><br>
+        </label>
+Site İyi Olmuşmu?<br>
+kötü------orta-------iyi<br>
+<label for="secim">
+<input type="range" min="0" step="1" max="2" required id="secim"><br>
+</label><br><br>
+        <label for="sifirla">
+        <input type="reset" value="Sıfırla" id="sifirla"><br>
+        </label>
+        <label for="girisyap">
+        <input type="submit" value="Giriş Yap" id="girisyap"><br>
+        </label>
+</form>
+</body>
+
+<!-- nabıyon be -->
+
+
+</html>
